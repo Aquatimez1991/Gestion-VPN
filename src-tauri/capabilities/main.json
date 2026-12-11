@@ -1,0 +1,1 @@
+{"identifier":"main","description":"Solo la ventana principal puede usar la API VPN y guardar exportaciones mediante un diálogo nativo.","windows":["main"],"permissions":["allow-api-request","allow-save-export","allow-connection-info","allow-check-connection","allow-configure-connection","allow-read-connection-profile","allow-save-connection-profile"]}

@@ -1,0 +1,6 @@
+{
+  "$schema": "https://schema.tauri.app/config/2", "productName": "SIGES", "version": "0.1.0", "identifier": "pe.gestionvpn.desktop",
+  "build": {"beforeDevCommand": "npm run start", "devUrl": "http://127.0.0.1:4200", "beforeBuildCommand": "npm run build", "frontendDist": "../dist/gestion-vpn/browser"},
+  "app": {"windows": [{"label": "main", "title": "SIGES · Gestión de solicitudes VPN", "width": 1440, "height": 940, "minWidth": 760, "minHeight": 600}], "security": {"csp": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src ipc: http://ipc.localhost; object-src 'none'; base-uri 'self'; frame-src 'none'"}},
+  "bundle": {"active": false}
+}

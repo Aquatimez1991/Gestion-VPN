@@ -1,0 +1,20 @@
+node_modules/
+dist/
+target/
+.angular/
+.runtime/
+output/
+*.sqlite*
+*.db*
+.env
+src-tauri/gen/
+*.log
+.playwright-cli/
+dist-desktop/
+*.network.json
+
+Informe de Practicas PPP1.docx
+videos/
+*.pem
+*.key
+*conexion*.json

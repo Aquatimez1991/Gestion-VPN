@@ -1,0 +1,12 @@
+[workspace]
+members = ["server", "src-tauri"]
+default-members = ["server"]
+resolver = "2"
+
+[workspace.package]
+edition = "2021"
+license = "UNLICENSED"
+
+[profile.release]
+lto = "thin"
+strip = true
